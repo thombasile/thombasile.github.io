@@ -168,6 +168,8 @@ button:focus-visible {
   color: var(--ink-soft);
   max-width: 46ch;
   margin: 0 0 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--rule);
 }
 
 .notes {
@@ -177,8 +179,7 @@ button:focus-visible {
 }
 
 .notes__item {
-  padding: 1.75rem 0;
-  border-top: 1px solid var(--rule);
+  padding: 1.25rem 0;
 }
 .notes__item:first-child { 
   border-top: none; 
@@ -195,10 +196,16 @@ button:focus-visible {
 }
 
 .notes__desc {
+  display: flex;
+  align-items: flex-end;
   font-size: 0.92rem;
   color: var(--ink-soft);
   max-width: 60ch;
   margin: 0;
+}
+
+.pdf__link {
+  margin-left: auto;
 }
 
 /* ---------- responsive ---------- */
